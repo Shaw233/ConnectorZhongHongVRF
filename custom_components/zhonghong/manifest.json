@@ -1,0 +1,10 @@
+﻿{
+  "domain": "zhonghong",
+  "name": "ZhongHong HVAC (Broadlink)",
+  "version": "1.0.0",
+  "documentation": "https://www.cnblogs.com/azureology/p/18979295",
+  "requirements": [],
+  "dependencies": [],
+  "codeowners": [],
+  "iot_class": "local_polling"
+}
